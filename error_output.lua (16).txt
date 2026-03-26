@@ -1,5 +1,4 @@
 -- wow this script had an infinite loop that wasnt resolved, this output was generated at runtime and is very bad.
--- script id: f8d4ce6372c4b4bc.lua
 local _gameGetService2 =game["GetService"]
 local _call3 =_gameGetService2(game, "Players")
 local _gameGetService4 =game["GetService"]
